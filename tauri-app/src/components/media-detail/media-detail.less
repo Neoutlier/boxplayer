@@ -578,6 +578,15 @@
   display: none;
 }
 
+/* The server detail page (Emby/Jellyfin/Plex) puts its season buttons inside
+   .episodes-section; the base rule above would otherwise hide them. */
+.media-detail .episodes-section .season-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
 :where(.media-detail) .episodes-grid {
   display: flex;
   flex-wrap: nowrap;
